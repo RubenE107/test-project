@@ -1,16 +1,11 @@
 services:
   app:
-    image: nginx:alpine
+    image: nginx:alpine 
     container_name: test-project-app
     restart: unless-stopped
     networks:
-      - public_net
+      - atlas_default
 
 networks:
-  public_net:
+  atlas_default:
     external: true
-    name: atlas_default
-
-
-
-#prueba6
