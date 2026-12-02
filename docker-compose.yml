@@ -1,0 +1,12 @@
+services:
+  app:
+    image: nginx:alpine
+    container_name: test-project-app
+    restart: unless-stopped
+    networks:
+      - public_net
+
+networks:
+  public_net:
+    external: true
+    name: atlas_default
