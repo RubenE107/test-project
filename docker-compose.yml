@@ -1,6 +1,6 @@
 services:
   app:
-    image: nginx:alpine 
+    image: ghcr.io/rubene107/test-project:latest
     container_name: test-project-app
     restart: unless-stopped
     networks:
